@@ -1,0 +1,1 @@
+def hitung_rata_rata(angka)
